@@ -60,10 +60,11 @@ dialog.reveal{animation:emerge .65s cubic-bezier(.19,.86,.35,1.14)}
 @media(max-aspect-ratio:1/1){.gift span{top:106%}}
 @media(prefers-reduced-motion:reduce){#unbox.play .stage,#unbox.play .parcel,#unbox.play .lid,#unbox.play .stage:after,#unbox.returned .stage,dialog.reveal{animation:none}}
 section p{padding:0 16px;text-wrap:balance}
-#catalog{padding:26px 0 14px;text-align:center;background:linear-gradient(#060e22,#0c1d38);border-top:1px solid #ffda8326}
+#catalog{padding:26px 0 14px;text-align:center;background:transparent}
 #catalog h2{margin:0;font:400 clamp(24px,3.2vw,34px)/1.2 Georgia,serif;letter-spacing:-.03em}
 #catalog h2::before,#catalog h2::after{content:'✦';display:inline-block;font:16px Georgia;color:#ffda83;margin:0 14px;vertical-align:middle}
 #products{display:block;width:min(100%,960px);height:min(calc(33vw + 44px),365px);margin:0 auto;border:0}
+html.embedded,html.embedded body,#products{background:transparent}
 html.embedded main{height:clamp(660px,calc(100svh - var(--gallery,360px)),860px)}
 html.embedded #map{width:max(100vw,820px)}
 @media(max-width:680px){html.embedded #map{width:166vw}}
